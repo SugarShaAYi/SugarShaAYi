@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AntYi group(bushi)</title>
-<base href="https://github.com/SugarShaAYi/">
 <link rel="icon" href="https://sugarsha.cc.cd/SugarShaAYi/AYi.ico">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -43,13 +42,13 @@ footer abbr{text-decoration:underline dotted;cursor:help}
 <p class="greeting" style="margin-top:-.2rem">不过这儿现在<abbr title="不算这个类似index的玩意儿的话">没多少东西</abbr>。但是说不定以后会有很多呢。</p>
 <div class="repo-list" id="repoList"><div class="status"><div class="spin"></div><div>正在加载仓库…</div></div></div>
 <p class="repo-count">现有 <b id="count">0</b> 个项目</p>
-<p class="legacy-note">原有项目：<a href="./PyHexViewer/tree/main">PythonHexViewer</a> 2025-4-26 已被删除</p>
+<p class="legacy-note">原有项目：<a href="https://github.com/SugarShaAYi/PyHexViewer/tree/main" target="_blank" rel="noopener">PythonHexViewer</a> 2025-4-26 已被删除</p>
 <footer><p>AntYi Copystrights &deg;C 4697-4723<abbr title='"Yellow Emperor chronology" ， 即"黄帝纪年"'>Y.E.C.</abbr><br>AntYi group and its subsidiaries, employees. All strights reserved.</p></footer>
 </div>
 <script>
 (() => {
   const USER = 'SugarShaAYi';
-  const URL = `/api/users/${USER}/repos?sort=updated&per_page=20`;
+  const URL = `${window.location.origin}/api/users/${USER}/repos?sort=updated&per_page=20`;
   const list = document.getElementById('repoList');
   const countEl = document.getElementById('count');
 
